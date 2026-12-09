@@ -8,12 +8,10 @@ while number > 0:
     if number <= 0:
         break
 
-print(f"Number of digits in the number is: {len(digits)}")
 
 armstrong = 0
 for digit in digits:
-    print(f"Digit power: {digit ^ len(digits)}, digit is {digit}")
-    armstrong += digit ^ len(digits)
+    armstrong += digit ** len(digits)
 
 if num == armstrong:
     print(f"This is an armstrong number")
