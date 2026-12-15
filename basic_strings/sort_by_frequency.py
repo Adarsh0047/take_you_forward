@@ -10,6 +10,7 @@ def get_frequency(string):
             freq[ch] = 1
     return freq
 
+
 freq = get_frequency(s)
 sorted_freq = sorted(freq.items(), reverse=False)
 # print(sorted_freq)

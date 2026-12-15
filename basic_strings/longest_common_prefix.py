@@ -1,4 +1,4 @@
-strings = ["lady" , "lazy"]
+strings = ["lady", "lazy"]
 
 
 subs = []
@@ -18,7 +18,7 @@ for s in subs:
 l_st = ""
 max_len = 0
 
-for k,v in freq.items():
+for k, v in freq.items():
     if len(k) > max_len:
         if v == len(strings):
             max_len = len(k)

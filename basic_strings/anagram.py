@@ -1,6 +1,7 @@
 s = "aab"
 t = "abb"
 
+
 def get_freq(string):
     freq = {}
     for ch in string:
@@ -9,6 +10,7 @@ def get_freq(string):
         else:
             freq[ch] += 1
     return freq
+
 
 if len(s) != len(t):
     print(f"Not anagram")
