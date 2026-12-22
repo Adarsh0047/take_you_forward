@@ -1,4 +1,4 @@
-nums = [0,1,0,3,12]
+nums = [0, 1, 0, 3, 12]
 num_mod = []
 zero_count = 0
 for n in nums:

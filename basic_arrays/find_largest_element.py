@@ -7,10 +7,9 @@ largest = num_sorted[-1]
 print(f"Largest element using brute force is: {largest}")
 
 
-
 # Single Traversal Approach. Time complexity is O(n)
 largest = nums[0]
-for i in (nums):
+for i in nums:
     if i > largest:
         largest = i
 

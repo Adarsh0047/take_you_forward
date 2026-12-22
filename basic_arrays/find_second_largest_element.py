@@ -44,7 +44,7 @@ for i in range(1, n):
             largest = nums[i]
             has_second_largest = True
         else:
-            largest = nums[i] 
+            largest = nums[i]
 
 if has_second_largest:
     print(f"Second Largest using optimal approach: {second_largest}")
